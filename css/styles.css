@@ -337,6 +337,8 @@ p+p {
   position:relative;
   margin-top:8px;
   align-self:center;
+  justify-self:center;
+  width:min(100%,480px);
   min-width:0
 }
 .hero-photo-frame {
@@ -360,6 +362,17 @@ p+p {
   object-fit:cover;
   object-position:50% 50%;
   border-radius:48% 48% 2px 2px
+}
+.hero-photo-crop {
+  position:relative;
+  overflow:hidden;
+  aspect-ratio:4 / 5;
+  border-radius:48% 48% 2px 2px;
+}
+.hero-photo .hero-photo-crop img {
+  width:100%;
+  height:auto;
+  border-radius:0;
 }
 .hero-photo figcaption {
   font-family:var(--serif);

@@ -1354,6 +1354,7 @@ textarea {
   }
   .hero-copy>.eyebrow {
     margin-bottom:15px;
+    margin-inline:auto;
     font-size:10px;
     letter-spacing:1.7px
   }

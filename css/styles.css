@@ -1576,6 +1576,9 @@ textarea {
   .about-copy>.eyebrow {
     font-size:10px
   }
+  .about-copy>.eyebrow,.order-copy>.eyebrow {
+    margin-inline:auto
+  }
   .order-layout {
     grid-template-columns:1fr;
     gap:33px
